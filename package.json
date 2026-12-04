@@ -1,0 +1,16 @@
+{
+  "name": "strkit",
+  "version": "1.4.2",
+  "description": "Small string toolkit: slugify, transliteration and locale-aware normalization.",
+  "keywords": ["string", "slug", "slugify", "transliterate", "normalize"],
+  "license": "MIT",
+  "author": "strkit contributors",
+  "main": "./strkit.js",
+  "types": "./strkit.d.ts",
+  "files": ["LICENSE", "README.md", "strkit.d.ts", "strkit.js"],
+  "scripts": {
+    "build": "node bin/build",
+    "test": "npm run build && node test/slugify.js"
+  },
+  "engines": { "node": ">=18.0.0" }
+}
